@@ -12,10 +12,10 @@
 
         python -m pip install --upgrade pip
         pip install pandas
-	pip install pyodbc
-	pip install pydata_google_auth
-	pip install google-cloud-bigquery
-	pip install pyarrow
+        pip install pyodbc
+        pip install pydata_google_auth
+        pip install google-cloud-bigquery
+        pip install pyarrow
 
 
 -	[VPN](https://jcesweden.sharepoint.com/:b:/s/all/EWiopSDq-i1JlPJJQBoguwcBR4zHBM4USbn31AiFDUh5kg?e=G98ihg)
@@ -40,24 +40,24 @@ In the tab ‘Additional Connection Parameters’ write ApplicationIntent=ReadOn
 3.	Google cloud: login with Lendify email address, data is in BigQuery.
 
 In Python: 
-username = 'yyyy@lendify.se'
-password = ‘'
-server = 'po4ncqs1n2.database.windows.net'
-database = 'Export'
-driver = 'ODBC Driver 17 for SQL Server'
-appintent = 'ReadOnly'
-auth = 'ActiveDirectoryPassword'
+    username = 'yyyy@lendify.se'
+    password = ‘'
+    server = 'po4ncqs1n2.database.windows.net'
+    database = 'Export'
+    driver = 'ODBC Driver 17 for SQL Server'
+    appintent = 'ReadOnly'
+    auth = 'ActiveDirectoryPassword'
 
-def az_connect_read(username,password,server,database,driver,appintent, auth):
-    engn=pyodbc.connect(
-                r'DRIVER={'+driver+'};'
-                r'SERVER='+server+';'
-                r'DATABASE='+database+';'
-                r'UID='+username+';'
-                r'PWD='+password+';'
-                r'ApplicationIntent='+appintent+';'
-                r'Authentication='+auth+''
-                )
-    return engn
+    def az_connect_read(username,password,server,database,driver,appintent, auth):
+        engn=pyodbc.connect(
+            r'DRIVER={'+driver+'};'
+            r'SERVER='+server+';'
+            r'DATABASE='+database+';'
+            r'UID='+username+';'
+            r'PWD='+password+';'
+            r'ApplicationIntent='+appintent+';'
+            r'Authentication='+auth+''
+            )
+        return engn
 
 
