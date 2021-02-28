@@ -7,7 +7,9 @@
 -	[Azure DevOps](https://azure.microsoft.com/en-us/services/devops/)
 -	[Azure Data Factory](https://adf.azure.com/datafactories)
 -	[Python  v3.8.7](https://www.python.org/downloads/)
+
     python packages:
+
         python -m pip install --upgrade pip
         pip install pandas
 	pip install pyodbc
