@@ -1,5 +1,6 @@
 # Software/Accounts needed:
 
+-       [Google SDL](https://cloud.google.com/sdk/docs/install)
 -	Microsoft Outlook
 -	[Microsoft Teams](https://www.microsoft.com/en-us/microsoft-365/microsoft-teams/download-app)
 -	[Slack](https://slack.com/intl/en-se/downloads/windows)
